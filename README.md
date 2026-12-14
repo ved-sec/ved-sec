@@ -24,5 +24,5 @@ A Student, United States Marine, & Incident Response/Cybersecurity Analyst Shift
 ---
 
 ###  Connect with Me
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_SLUG](https://linkedin.com/vedant-r)
+- **LinkedIn:** [linkedin.com/in/ved-sec](https://linkedin.com/vedant-r)
 - **Email:** vedantranganathan46@gmail.com
